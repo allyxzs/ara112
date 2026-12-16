@@ -1,0 +1,5 @@
+{
+  "mensagem": "IndexError: list index out of range at relatorio.py:87",
+  "contexto": "a lista de resultados vem vazia quando o filtro não encontra nada; o código pede o primeiro item",
+  "passosFeitos": ["reproduzir", "ler"]
+}
